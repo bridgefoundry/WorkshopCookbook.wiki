@@ -13,7 +13,7 @@ Ideally, your small groups will have access to a white board or large sticky not
 After-parties are generally held at a location other than the workshop venue. Hosting an all-day workshop requires effort on the sponsor's part. Hosting an afterparty is a different event and requires even more effort. Having it at a nearby bar, coffee shop, etc. means letting the host move their chairs back.
 
 So how does this work?
-* [does the organizer generally reserve a space at a bar, or do folks just pile into a place?]
+* Most of the time, it's not a big deal to pile into a bar, since we're arriving around 5pm on a Saturday, before things are busy. For especially big workshops (>100 people total) it's a good idea to give the bar a heads up and reserve the space. (We don't pay for the space though.)
 * Students pay for their own drinks
 * If there's an after-party sponsor, the money is used to pay for drinks (and a tip!)
  * The expectation is one drink per volunteer
