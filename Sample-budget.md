@@ -5,11 +5,9 @@ The main expense is catering, but you'll also need a few supplies (pens, nametag
 * $100 for coffee for workshop morning
 * $500-700 for Saturday lunch from a catering service/restaurant
  * Getting food from a grocery store like Whole Foods is way cheaper than hiring a restaurant. I ordered 70 pounds of food (a variety of pasta and regular salads and hummus) for a workshop with about 100 students and volunteers. The total came to $584 and there were leftovers.
-* $300 for workshop after-party 
- * After-parties are generally held at bars (as opposed to the daytime venue, it's a bit much for a space sponsor).
- * After-parties can still happen if there's no drink sponsor – it's just nice to give the volunteers.
+* $300 for [workshop after-party](https://github.com/railsbridge/docs/wiki/_preview#venue-for-the-afterparty)
  * Cost for sponsorship is for drinks and tip for 25 volunteers (students pay for drinks).
- * If you have extra money, it's nice to get some appetizers to share.
+ * $300/25= $12 per drink & tip (this may be more or less, depending on the venue)
 
 ## Other Expenses
 * Name tags and pens shouldn't cost you more than $30.
