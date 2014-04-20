@@ -11,7 +11,7 @@
 * Link to the the post-workshop survey results
 
 ### <a name="reimburse"/> Get reimbursed for expenses
-* Send Austin, RailsBridge treasurer, the info and scanned receipts.
+* Follow the [guide for being reimbursed from school factory](https://atrium.schoolfactory.org/bridgefoundry/node/108690)
 
 ### <a name="updatewiki"/>Update this wiki with your brilliant discoveries
 * Pretty please!
