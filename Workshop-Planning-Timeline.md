@@ -34,16 +34,16 @@
 * [Deal with inevitable issues](Installfest-Tasks#-dealing-with-inevitable-issues)
 
 ### At the Workshop
-* [Set up! Welcome desk, presentation space,  classrooms, & food](Workshop-tasks/#wiki-setup)
-* [Greet, check in, and nametag students and volunteers](Workshop-tasks/#wiki-greet)
-* [Give the opening presentation](Workshop-tasks/#wiki-opening)
-* [Figure out who really showed up; match students & teachers accordingly](Workshop-tasks/#wiki-remixlevels)
-* [Keep time: remind/make all groups take breaks](Workshop-tasks/#wiki-timekeeper)
-* [Feed people lunch, make them go back to class](Workshop-tasks/#wiki-lunch)
-* [Email post-workshop survey link](Workshop-tasks/#wiki-postsurvey)
-* [Give the closing presentation](Workshop-tasks/#wiki-closing)
-* [Facilitate the teacher retro](Workshop-tasks/#wiki-teacherretro)
-* [Party party party!](Workshop-tasks/#wiki-afterparty)
+* [Set up! Welcome desk, presentation space,  classrooms, & food](Workshop-tasks#-set-up-welcome-desk-presentation-space-classrooms--food)
+* [Greet, check in, and nametag students and volunteers](Workshop-tasks#-greet-check-in-and-nametags)
+* [Give the opening presentation](Workshop-tasks#-give-opening-presentation)
+* [Figure out who really showed up; match students & teachers accordingly](Workshop-tasks#-figure-out-who-really-showed-up-match-students--teachers-accordingly)
+* [Keep time: remind/make all groups take breaks, eat lunch](Workshop-tasks#-keep-time-remindmake-all-groups-take-breaks-eat-lunch)
+* [Feed people lunch, make them go back to class](Workshop-tasks#-feed-people-lunch-make-them-go-back-to-class)
+* [Email post-workshop survey link](Workshop-tasks#-email-post-workshop-survey-link)
+* [Give the closing presentation](Workshop-tasks#-closing-presentation)
+* [Retrospectives](Workshop-tasks#-retrospectives)
+* [Party party party!](Workshop-tasks#-party-party-party)
 
 ### Aftermath
 * [Send follow-up encouragement to students, thank yous to teachers & host space](aftermath/#wiki-followup)
