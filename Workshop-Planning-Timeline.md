@@ -28,10 +28,10 @@
 * [Figure out student class levels](Workshop-Planning-Tasks/#wiki-levels)
 
 ### At the Installfest
-* [Set up a good Installfest space](Workshop-Planning-Tasks/#wiki-installspace)
-* [Set up a welcome desk with class level confirmation](Workshop-Planning-Tasks/#wiki-welcomedesk)
-* [Identify a Github point person for real-time updates](Workshop-Planning-Tasks/#wiki-updates)
-* [Deal with inevitable issues](Workshop-Planning-Tasks/#wiki-installfestissues)
+* [Set up a good Installfest space](Installfest-Tasks#setting-up-a-good-installfest-space)
+* [Set up a welcome desk with class level confirmation](Installfest-Tasks#-welcome-desk-with-class-level-confirmation)
+* [Identify a Github point person for real-time updates](Installfest-Tasks#-identify-github-point-person-for-real-time-updates)
+* [Deal with inevitable issues](Installfest-Tasks#-dealing-with-inevitable-issues)
 
 ### At the Workshop
 * [Set up! Welcome desk, presentation space,  classrooms, & food](Workshop-tasks/#wiki-setup)
