@@ -1,6 +1,6 @@
 ### [[The Railsbridge Cookbook|Cookbook]]: How to Organize Every Workshop
 
-### [[RailsBridge To Do List]]
+### [[RailsBridge Volunteer Opportunties]]
 
 ### [[Feature Requests versus Pull Requests: a brief manifesto|Feature Requests v. Pull Requests]]
 
