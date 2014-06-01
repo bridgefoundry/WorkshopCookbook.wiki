@@ -6,7 +6,7 @@
 ## Communication things:
 
 * I made a Git/Hub one page pull request guide that I would love help expanding: http://railsbridge.github.com/bridge_troll/. Suggestions? Send ‘em my way (lillie.chilen@gmail.com).
-* Blogging. We need bloggers. Can you blog about something (or anything even tangentially) related to RailsBridge?
+* Blogging. Please write a [guest blog post](http://blog.bridgefoundry.org/guest-submissions/). Write about your experience as a student, TA, teacher or organizer.  Interview someone else about their experience.  Share tips for leveling up!  
 * It would be fantastic to have a topic/skills roadmap for the RoR ecosystem (and the Railsbridge curricula in particular). Ping the mailing list if you’re interested in working on that!
 
 ## Outreach things
