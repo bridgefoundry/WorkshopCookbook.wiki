@@ -1,6 +1,7 @@
 ## Coding things:
 
-* We have a Tracker backlog of lots of things that would make the RailsBridge web presence better: https://www.pivotaltracker.com/projects/710609. Some of them are easy, some are harder, any would be a huge help.
+* BridgeTroll
+* RailsBridge website: https://github.com/railsbridge/site_de_railsbridge_2013 We have a Tracker backlog of lots of things that would make the RailsBridge web presence better: https://www.pivotaltracker.com/projects/710609. Some of them are easy, some are harder, any would be a huge help.
 
 ## Communication things:
 
