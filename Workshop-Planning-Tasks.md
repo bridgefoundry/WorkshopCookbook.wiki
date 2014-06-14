@@ -25,7 +25,7 @@ Bridge Troll can be used to
  * Record check-ins of students and volunteers on Installfest and Workshop days
  * Arrange attending students and volunteers into small groups on the day of the event
 
-_In the week before the event, send pings to your students through Bridge Troll about Downloading & Installing Xcode so that everyone's ready for Installfest. Also remind them that they can return to Bridge Troll to modify their RSVP, class level preference, dietary and child care needs._
+_In the week before the event, send pings to your students through Bridge Troll about Downloading & Installing Xcode so that everyone's ready for Installfest. Also remind them that they can return to Bridge Troll to modify their RSVP, class level preference, dietary and needs for any children they plan to bring._
 
 ### <a name="meetup"/>Post the event on Meetup.com
 If your workshop is in SF, contact Bosco & Caleb for organizer permission via [sfruby.info/suggestion](http://www.sfruby.info/suggestion/), so you can post to the [SF Ruby Meetup](http://sfruby.info). You will create:
@@ -113,11 +113,12 @@ When people join the SF Ruby meetup to attend a workshop, they don't always real
 You can find templates for emails in the [[materials section|materials]] under "Communication".
 
 
-### <a name="childcare"/>Arrange childcare
-* Anecdotally, few people take you up on childcare; more people tend to use nursing/pumping space, actually.
-* It's worth checking with the people who said they needed childcare to make sure they still really do. Many do not realize that you really will provide it if they ask, and will try and make other arrangements after requesting it. Check in with them as soon as you can after the initial request to confirm. 
+### <a name="childcare"/>Arrangements for Children
+* What we offer is a supervised play area. Since parents are nearby and ultimately responsible for their kids, we do not provide full child care with all that implies.  We use experienced babysitters or trusted volunteers.  We have never had professional child care facility or staff.  
+* Anecdotally, few people will bring kids, but knowing it is available will often allow parents to immediately RSVP, even if later a partner can take the kids; people more frequently need nursing/pumping space
+* It's worth checking with the people who said they needed to bring children to make sure they still really do. Many do not realize that you will be providing it specifically for them, and will try and make other arrangements after requesting it. Check in with them as soon as you can after the initial request to confirm. 
 * We have a list of contact info for sitters; email the workshop mailing list (which you should already be subscribed to!) at https://groups.google.com/forum/?fromgroups#!forum/railsbridge-workshops for access.
-
+* We usually use a simple [parent waiver](https://www.dropbox.com/s/5nr2ctdpqk0cmiq/RailsBridge%20parent%20waiver.docx).  If requested by a venue, we can add more legal caveats.  We can share a sample of that (ask on the list).
 ### <a name="objects"/>Obtain necessary objects: power cords, flash drives, name tags, pens, etc.
 > To do: develop physical items plans (#1 plan: don't lose the stuff)
 
