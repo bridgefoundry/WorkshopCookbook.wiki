@@ -20,7 +20,7 @@ Here's what we consider to be appropriate expenses:
 
 ### Finance Team
 
-The Finance Team is comprised of Lillie Chilen, Rachel Myers, Luke Morris, Melissa Xie, Austin Putman, Sarah Allen, and Sarah Mei. Finance things should be emailed to finance@railsbridge.org.
+The Finance Team is comprised of Rachel Myers, Melissa Xie, Austin Putman, Sarah Allen, and Sarah Mei. Finance things should be emailed to finance@railsbridge.org.
 
 ## Tax-deductible Donations
 
