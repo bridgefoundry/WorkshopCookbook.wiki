@@ -12,7 +12,6 @@
 ## Outreach things
 
 * We could use better materials for a quick intro to organizing. The cookbook is great for all the details, but a less threatening introduction would be great.
-* A form! Where people who want to have workshops in their area can communicate this fact!
 
 ## Curriculum things:
 
