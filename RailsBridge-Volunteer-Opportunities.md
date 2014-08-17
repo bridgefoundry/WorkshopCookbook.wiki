@@ -1,7 +1,7 @@
 ## Coding things:
 
 * BridgeTroll is our workshop and volunteer event registration system. Our fun open source event management software project is chugging along, and we could use help with coding, documentation, bug testing, and UX!  See the [bridge_troll github repo](https://github.com/railsbridge/bridge_troll) for more info
-* RailsBridge website: https://github.com/railsbridge/site_de_railsbridge_2013 We have a Tracker backlog of lots of things that would make the RailsBridge web presence better: https://www.pivotaltracker.com/projects/710609. Some of them are easy, some are harder, any would be a huge help.
+* RailsBridge website: https://github.com/railsbridge/railsbridge_dot_org We have a Tracker backlog of lots of things that would make the RailsBridge web presence better: https://www.pivotaltracker.com/projects/710609. Some of them are easy, some are harder, any would be a huge help.
 
 ## Communication things:
 
