@@ -7,7 +7,7 @@
 * http://blog.cynthiakiser.com/blog/2012/07/14/notes-for-boulder-railsbridge-workshop/
 * http://blog.rubyfuza.org/2013/01/spreading-rails-love.html
 * http://blog.noupsi.de/post/5133147403/beginner-ruby-the-railsbridge-curriculum
-* http://www.blog.bridgeutopiaweb.com/post/rails-bridge-a-new-community-for-people-who-want-to-do-well-with-the-framework/
+* http://c.kat.pe/rails-bridge-a-new-community-for-people-who-want-to-do-well-with-the-framework/
 * http://nataliacecire.blogspot.com/2011/05/railsbridge-workshops.html
 * http://www.corinnee.com/2013/03/a-saturday-spent-railsbridge-and-ruby-on-rails/
 * http://connectionrequired.com/blog/2009/05/contributing-to-railsbridge/
