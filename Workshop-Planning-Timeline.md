@@ -1,3 +1,5 @@
+This timeline was created with big workshops in mind, so if you are planning a workshop with 10-20 (or maybe even 30) students, we'd recommend checkout out the [[Minimum Viable Workshop]] first, and then come back to this if you're curious about ways you could organize your workshop.
+
 ### Finding space, sponsors, volunteers & students
 * [Identify existing communities to collaborate with](Finding-space,-sponsors,-volunteers,-and-students/#wiki-find_community)
 * [Find a space](Finding-space,-sponsors,-volunteers,-and-students/#wiki-find_space)
