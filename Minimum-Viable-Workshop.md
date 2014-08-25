@@ -16,7 +16,7 @@ Any number of factors can decide the size of the workshop: the size of the space
 
 ## How to run an Installfest
 
-* Give people pizza or something else to eat, and something to drink, be it soda or beer.
+* Give people pizza or something else to eat, and something to drink.
 * Put a link to the Installfest instructions on a white board, projector, or visible sign somewhere.
  * Also, telling people the wifi name & password is helpful.
 * Give people name tags, if you have them.
@@ -26,7 +26,7 @@ Any number of factors can decide the size of the workshop: the size of the space
 
 ## How to run a Workshop
 
-* Order breakfast & lunch ahead of time, or that day. And coffee ... people usually need coffee.
+* Order breakfast & lunch ahead of time, or that day. And coffee & tea.
 * Start with an opening presentation welcoming everyone and getting people excited about the day. Then, get to work. There are a lot of different ways to run the day:
 
 #### Self-guided
