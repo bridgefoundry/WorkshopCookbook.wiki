@@ -41,7 +41,7 @@ Recommendations:
 
 #### Small Groups
 
-If you have conference room or break-out spaces, and enough volunteers, breaking into small groups based on experience level and having a teacher walk the class through the curriculum can be really fun. If you're doing this, we recommend using [Bridge Troll](http://www.bridgetroll.org/) to check people in so you can use the software we built to separate them into groups and projecting the group divisions if possible.
+If you have conference rooms or break-out spaces, and enough volunteers, breaking into small groups based on experience level and having a teacher walk the class through the curriculum can be really fun. If you're doing this, we recommend using [Bridge Troll](http://www.bridgetroll.org/) to check people in so you can use the software we built to separate them into groups and projecting the group divisions if possible.
 
 Recommendations:
 * If you have more than one volunteer per small group, give the teachers/TAs a few minutes to chat amongst themselves before sending the students their way.
