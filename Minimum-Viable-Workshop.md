@@ -8,16 +8,57 @@
 
 ## The Bare Necessities 
 Here’s what you need for a minimum viable workshop:
-* A space
+* A space with wifi
 * Teachers
 * Participants 
 * Teacher Training (as late as during the Installfest)
-* Installfest (Friday night)
-* Workshop (Saturday day)
+* Installfest (usually Friday night)
+* Workshop (usually Saturday day)
 
-Any number of factors can decide the size of the workshop: the size of the space, the number of teachers available, or the number students interested. If you're striking out on your own, start small and get bigger. 
+Any number of factors can decide the size of the workshop: the size of the space, the number of teachers available, or the number students interested. If you're striking out on your own, start small and get bigger.
+
+## How to run an Installfest
+
+* Give people pizza or something else to eat, and something to drink, be it soda or beer.
+* Put a link to the Installfest instructions on a white board, projector, or visible sign somewhere.
+ * Also, telling people the wifi name & password is helpful.
+* Give people name tags, if you have them.
+ * It can be helpful to have students write "S" real big and volunteers write "V" real big on the name tags.
+* Tell the students to raise their hands or find a volunteer when they are stuck on something.
+* Tell the volunteers to walk around and ask people "How's it going?" or something else neutral like that, and to avoid clumping in groups of volunteers for too long at a time.
+
+## How to run a Workshop
+
+* Order breakfast & lunch ahead of time, or that day. And coffee ... people usually need coffee.
+* Start with an opening presentation welcoming everyone and getting people excited about the day. Then, get to work. There are a lot of different ways to run the day:
+
+#### Self-guided
+
+If you're in one big space, or don't have enough volunteers to have a teacher per class, you can have people go through the curriculum in the same way they went through the Installfest.
+
+Recommendations:
+* Divide students into approximate levels (maybe "Beginner" and "Advanced") and have them sit together.
+* Explain which curricula would be a good place to start, depending on their goals for the day.
+ * The [Intro to Rails](http://docs.railsbridge.org/intro-to-rails/) curriculum starts with a few pages of Ruby before getting into Rails, so total beginners would be fine starting with that if they are excited about getting something online, or starting with our separate [Ruby curriculum](http://docs.railsbridge.org/ruby/).
+* Again, remind volunteers to ask students how it's going, or what they're working on, since not all of them will raise their hands when they're stuck.
+
+#### Small Groups
+
+If you have conference room or break-out spaces, and enough volunteers, breaking into small groups based on experience level and having a teacher walk the class through the curriculum can be really fun. If you're doing this, we recommend using [Bridge Troll](http://www.bridgetroll.org/) to check people in so you can use the software we built to separate them into groups and projecting the group divisions if possible.
+
+Recommendations:
+* If you have more than one volunteer per small group, give the teachers/TAs a few minutes to chat amongst themselves before sending the students their way.
+* Remind the individual classes to take a break at least once in the afternoon.
+
+### Post-workshop
+
+* Give a short final presentation where you encourage people to keep learning and help out with RailsBridge if they want.
+* Ending with a retro is a great way to find out what the students and volunteers found exciting and challenging about the day, and suggestions they have for making the next workshop better.
+ * If you have the space, doing separate retros for students and volunteers can make it easier for each group to provide honest feedback about their experience, but together works, too.
 
 ## Finding or Starting an Ecosystem
-Workshops need to be part of an ecosystem to be successful. It seems to work best when there is a community, events, and resources available locally. For Ruby and women, regular in-person meetings seem to make a big difference. If there isn't already a monthly meetup, plan to start one after the workshop. If you have a large enough community and a founding team with stamina, plan a series of workshops, so that workshop graduates can come back and TA the next workshop. Learn, understand, practice, teach is a powerful sequence. Women often respond to need more than self-promotion; what they won't do for themselves, they will often do for a like-minded community.
+Really successful workshops are part of an ecosystem, so that after the workshop is over, there is a community for students to join. It seems to work best when there is a community, events, and resources available locally.
+
+If there isn't already a monthly meetup, plan to start one after the workshop. If you have a large enough community and a founding team with stamina, plan a series of workshops, so that workshop graduates can come back and TA the next workshop. Learn, understand, practice, teach is a powerful sequence.
 
 ### [[Back to Cookbook Home|Cookbook]]
