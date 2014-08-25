@@ -13,7 +13,8 @@ Here’s what you need for a minimum viable workshop:
 * Workshop (usually Saturday day)
 
 Big plusses if you can:
-* Food - Friday dinner (pizza?), Saturday breakfast (bagels?), Saturday lunch (sandwiches?)
+* Food: Friday dinner (pizza?), Saturday breakfast (bagels?), Saturday lunch (sandwiches?)
+* A play group - a space for people to bring their children for a supervised playgroup if needed.
 
 Any number of factors can decide the size of the workshop: the size of the space, the number of teachers available, or the number students interested. If you're striking out on your own, start small and get bigger.
 
