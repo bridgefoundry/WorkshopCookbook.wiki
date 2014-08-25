@@ -14,6 +14,10 @@ The [[Workshop Planning Timeline]] is a good place to start; it's divided into s
 
 This cookbook was originally written for people organizing workshops in San Francisco, so there are some places where we incorrectly assume where you are planning a workshop. Please help us by updating those sections, or leaving comments like (SF-only) if there are places where we say things that are only applicable in SF.
 
+![Poster with text "Always leave a place better than you found it"](http://www.octanecreative.com/gallery42/licensing/airstream_quote.jpg)
+
+Seriously, it would be great if you edited this wiki to make it better! :heart: :heart: :heart:
+
 #### Help us help you :heart: 
 
 We have a lot of past organizers who can help you figure out what to do. Email organizing@railsbridge.org and we'll introduce you to an organizing mentor!
