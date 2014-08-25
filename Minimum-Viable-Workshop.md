@@ -9,7 +9,6 @@ Here’s what you need for a minimum viable workshop:
 * A space with wifi
 * Teachers
 * Participants 
-* Teacher Training (as late as during the Installfest)
 * Installfest (usually Friday night)
 * Workshop (usually Saturday day)
 
