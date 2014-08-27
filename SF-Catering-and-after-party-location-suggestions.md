@@ -12,8 +12,11 @@
 * 100 Bush St. Suite 102
 * (415) 433-9682
 
-When ordering hot breakfast sandwiches, note to cut in half and wrap individually.
+They have a great catering delivery service on bagels. Order enough bagels to cover about 70% of attendees/volunteers with ‘Yes’ RSVP. If you order hot sandwiches, let them know when you order to cut in halves and wrapped individually.  They're happy to oblige & it makes setup that much faster for you.
 Request Extra cups & cream for coffee.
+
+### Coffee Bean
+A reasonable coffee shop who will deliver which includes sugar, milk, disposable cups etc. A Cambro (5 gallons) is usually MORE than enough for 70 people as not everyone will drink coffee.
 
 ## Lunch Catering
 ### [Whole Foods SOMA](http://wholefoodsmarket.com/stores/soma/catering/)
