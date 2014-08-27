@@ -34,7 +34,16 @@ Request Extra cups & cream for coffee.
 ### [Triptych Restaurant](http://www.triptychsf.com/catering.html)
 * (415) 703-0557	
 * Contact: David Kittredge
-* Notes: David is the owner and very very helpful and patient. Tell him your budget and he'll make it work. This restaurant is often used by Pivotal for catering.
+* Notes: David is the owner and very very helpful and patient. Tell him your budget and he'll make it work. This restaurant is often used by Pivotal for catering. He has a standard menu for us that is both in our budget and deliciously accommodates all the diets (meat-eaters, vegetarian, vegans and gluten free). To order food from Triptych, give them a few weeks notice, and email david (at) triptychsf.com with something like this:
+
+> Hi David,
+>
+> My name is [Sarah]. I'm organizing a RailsBridge Workshop. RailsBridge gave me your contact information and said Triptych had catered several workshops in the past. We're having a workshop on [Saturday, August 11], and we've scheduled lunch for [12:30]. It's set for the [IGN office] at [500 2nd Street]. 
+>
+> We're expecting [100] people, but RailsBridge suggested that we should give a smaller head count of [75% of the expected headcount]. As usual, we need a menu that accommodates vegans, vegetarians and gluten-free diets and meat-eaters. I'm ccing my co-organizer, [Samantha], and including both our phone numbers below for when you need us the morning of. Do you think that will work?
+
+> Thanks,
+> You
 
 ### [San Francisco Soup Company - Financial District](http://www.sfsoupcocatering.com/)
 * Gary, catering manager
