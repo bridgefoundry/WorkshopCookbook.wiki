@@ -4,7 +4,7 @@
 If you haven't already, join: https://groups.google.com/forum/#!forum/railsbridge-workshops. You can email the list with questions, requests, panic, or jokes. We're all here to help. 
 
 ### <a name="createissue"/>Create an issue on the Organizers Github Repository
-As described in the [organizer's wiki](https://github.com/railsbridge/organizing#kick-off-a-workshop), we use Github Issues to help coordinate event planning. 
+As described in the [organizer's repo](https://github.com/railsbridge/organizing#kick-off-a-workshop), we use Github Issues to help coordinate event planning. 
 
 ### <a name="confirmvenue"/>Confirm dates & details with the hosting venue
 The Railsbridge meta-organizers have introduced you via email to the contact person at the venue. You'll want to confirm that the dates still work for them, how much room they have (which you will use to guide the RSVP cap on Bridge Troll), and lots of other details. So many, in fact, that we have a whole separate page: [[hosting venue questions|hosting venue questions]].
