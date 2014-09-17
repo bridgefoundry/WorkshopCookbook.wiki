@@ -8,7 +8,7 @@ _This timeline was created with big workshops (50-100 students) in mind, so if y
 * [Recruit participants](Finding-space,-sponsors,-volunteers,-and-students/#wiki-find_students)
 
 ### First steps once the major details are ironed out
-* [Join the organizer's listserve](Workshop-Planning-Tasks/#wiki-joinlistserve)
+* [Join the organizer's email mailing list](Workshop-Planning-Tasks/#wiki-joinlistserve)
 * [Confirm dates & details with the hosting venue](Workshop-Planning-Tasks/#wiki-confirmvenue)
 * [Meet your workshop mentor, if first time organizing](Workshop-Planning-Tasks/#wiki-meetmentor)
 * [Check in with Isa to include your workshop in the RailsBridge Calendar](Workshop-Planning-Tasks/#wiki-calendarlisting)
@@ -49,7 +49,7 @@ _This timeline was created with big workshops (50-100 students) in mind, so if y
 
 ### Aftermath
 * [Send follow-up encouragement to students, thank yous to teachers & host space](aftermath/#wiki-followup)
-* [Send a writeup and survey results to the organizer's listserve](aftermath/#wiki-writeup)
+* [Send a writeup and survey results to the organizer's email mailing list](aftermath/#wiki-writeup)
 * [Get reimbursed](aftermath/#wiki-reimburse)
 * [Update this wiki with your brilliant discoveries](aftermath/#wiki-updatewiki)
 
