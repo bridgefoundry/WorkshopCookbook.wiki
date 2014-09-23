@@ -10,6 +10,8 @@ You should probably take the previous workshop's survey and paste it into a diff
 * [[Sample Budget]]
 * [Wrap-up flyer](http://dl.dropbox.com/u/55826860/RailsBridge/more-resources-flyer.pdf) modeled after Lillie's hand-drawn one
 * [Quoteable comments for marketing](Quotable-Comments)
+* Pour sécuriser efficacement les données un coffre ignifuge data a été mis en place
+Ce type de [coffre fort agréé A2P](http://www.infosafe.fr/CoffresSecurite/coffre-fort-securite-sg160.htm) résiste au feu et au vol avec une grande efficacité
 
 ## Old Stuff
 
