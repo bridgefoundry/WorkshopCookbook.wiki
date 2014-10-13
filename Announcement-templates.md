@@ -24,7 +24,7 @@ Organizers
 ### Description: 
 This workshop will be in Location city at Organization/Company name, Full street address, City. _(If applicable, list nearby transit stops, and whether the location is wheelchair accessible.)_
 
-_If you are focusing on a particular constituency, include text like the following: "This workshop is intended to reach out to women who are new to Ruby and Rails. To register, you must identify as a woman. Men, you are welcome to come if you find a woman who wants to learn Ruby and Rails who will register and bring you as a guest."_
+_If you are focusing on a particular constituency, include text like the following: "RailsBridge workshops focus on providing opportunities for under-represented populations in tech. If you are not a member of an underrepresented group, you can only attend as a student if you're the guest of someone who is a member of the workshop's target population. The workshop provides an opportunity for you to participate in outreach efforts and encourage someone to attend with you who might not otherwise come."_
 
 In this workshop, we'll take you through building a complete web application using Ruby on Rails. By the end of the workshop, you'll have an application on the internet that connects to a database and reads and writes information. We'll meet up Friday night to install all of the software you need, and then spend workshop day learning and writing code. 
 
