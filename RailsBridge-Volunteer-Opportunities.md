@@ -9,10 +9,6 @@
 * We always need help improving our workshop organizing and code contributor documentation. Please edit errors you find or add pages to improve current materials.
 * It would be fantastic to have a topic/skills roadmap for the RoR ecosystem (and the Railsbridge curricula in particular). Ping the mailing list if you’re interested in working on that!
 
-## Outreach things
-
-* We could use better materials for a quick intro to organizing. The cookbook is great for all the details, but a less threatening introduction would be great.
-
 ## Curriculum things:
 
 * There are JavaScript, Git, and iOS curricula in the works. Want to help with those, or write a new one? Join the workshop Google group and introduce yourself!
