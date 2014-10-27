@@ -30,22 +30,9 @@ Bridge Troll can be used to
 
 _In the week before the event, send pings to your students through Bridge Troll about Downloading & Installing Xcode so that everyone's ready for Installfest. Also remind them that they can return to Bridge Troll to modify their RSVP, class level preference, dietary and needs for any children they plan to bring._
 
-### <a name="meetup"/>Post the event on Meetup.com
-If your workshop is in SF, contact Bosco & Caleb for organizer permission via [sfruby.info/suggestion](http://www.sfruby.info/suggestion/), so you can post to the [SF Ruby Meetup](http://sfruby.info). You will create:
-* A Installfest
-* A workshop
-* A teacher training (can be scheduled closer to event)
+### <a name="meetup"/>Publicize!
 
-The workshop event you post on Meetup should be for publicity purposes **ONLY**. It helps the first time students if you state this in the description on the Meetup workshop page. Set the RSVP limit to 1 (just you) and link to the Bridge Troll event for people to do their actual sign ups. If Meetup doesn't have a lot of use in your area, you can avoid making the Meetup event and try to get the word out in another way. Until Bridge Troll adds a comment feature, Meet Up is also a good place for attendees to ask common questions, so check on it from time to time to answer FAQs.
-
-Your Meetup description can simply be:
-This page is for publicity purposes only. Please RSVP for this event on Bridge Troll: [link]
-
-
-
-### <a name="survey"/>Survey the students and volunteers
-
-Bridge Troll now handles all pre-workshop surveying of students and volunteers. (And soon will also handle follow-up surveys, too.) You can view the survey responses on the Organizer Console.
+If your city has a Meetup related to the event your putting on (for example, a Ruby meetup), you might want to email the mailing list for the Meetup or create a publicity-only event with an RSVP limit of 1 to point people toward Bridge Troll for RSVPs. (This can be pretty confusing, so you probably only want to do it if you're having trouble finding students or volunteers from your other publicity efforts.)
 
 ### <a name="catering"/>Arrange catering
 
