@@ -59,7 +59,7 @@ Bridge Troll is our workshop and volunteer event registration system. It is well
 RailsBridge.org is a Rails app with static pages that hits a couple of API endpoints in Bridge Troll to return workshop/event details. It's development has been mostly dormant since mid-2013, but there are some really fun projects waiting to happen there. (Individual chapter pages, visualizations of RailsBridge's impact?)
 
 * Repo: https://github.com/railsbridge/railsbridge_dot_org
-* Feature Backlog: https://www.pivotaltracker.com/projects/710609
+* Feature backlog & bugs: https://github.com/railsbridge/railsbridge_dot_org/issues
 
 ## Other projects:
 
