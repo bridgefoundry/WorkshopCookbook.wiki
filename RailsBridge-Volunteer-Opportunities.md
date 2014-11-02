@@ -1,3 +1,5 @@
+# Projects
+
 ## Communication Projects
 
 #### Improving Curriculum Feedback Loops
@@ -62,3 +64,33 @@ RailsBridge.org is a Rails app with static pages that hits a couple of API endpo
 ## Other projects:
 
 * Bridge Foundry
+
+# Roles
+
+There are a lot of projects up there! If you're interested in helping managing one or more, and want to help recruit other people to do projects, too, check out some of these roles that the RailsBridge board is currently looking to invent and fill. 
+
+Email board@railsbridge.org if you're interested :boom:
+
+* Teacher Development Lead *
+
+Help teachers level up! Develop a way for teachers to get meaningful feedback, partner with other organizations to share best practices, improve the teacher training (or make a new one?), and more.
+
+* Director of Communications *
+
+Recruit and manage a team of people to spread the word about RailsBridge. This person could be the blog editor, tweet poster, and our PR lead, but we're hoping that they will instead work with other people to make sure those things are all happening. The board will definitely help with recruiting those people!
+
+* Geographic Outreach Coordinator * 
+
+Help new cities / locations get off the ground with workshops!
+
+* In-kind Donation & Partnership Coordinator *
+
+Sometimes organizations and companies want to give us stuff, or partner with us in some way. We currently deal with this in a very ad-hoc way, and so some opportunities are left by the wayside. This person would make sure that the partnership was a good fit for us, and if so, shepherd it along.
+
+* Conference Outreach Coordinator * 
+
+Many of our first workshops in a new location happen in conjunction with a conference. This person would proactively reach out to conferences to spread the good word about RailsBridge! They would work with the board to set a reasonable goal for number of new conference-adjacent workshops, and then go for it. (With the support and connections of the board, of course.)
+
+* Diversity & Inclusion Manager *
+
+The majority of RailsBridge workshops have reached to women, but there are so many other groups that are much more underrepresented in tech, and we want to reach out to them! This person will build relationships with other organizations so we can reach out to other underrepresented populations in effective ways.
