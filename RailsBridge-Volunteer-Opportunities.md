@@ -3,15 +3,15 @@
 #### Bridge Troll
 Bridge Troll is our workshop and volunteer event registration system. It is well-tested Rails app developed mostly by [Travis Grathwell](https://github.com/railsbridge/bridge_troll/graphs/contributors). Travis is always happy to review pull requests!
 
-Repo: https://github.com/railsbridge/bridge_troll
-Feature backlog: https://www.pivotaltracker.com/n/projects/608983
-Project mailing list: https://groups.google.com/forum/#!forum/bridge-troll
+* Repo: https://github.com/railsbridge/bridge_troll
+* Feature backlog: https://www.pivotaltracker.com/n/projects/608983
+* Project mailing list: https://groups.google.com/forum/#!forum/bridge-troll
 
 #### RailsBridge.org
 RailsBridge.org is a Rails app with static pages that hits a couple of API endpoints in Bridge Troll to return workshop/event details. It's development has been mostly dormant since mid-2013, but there are some really fun projects waiting to happen there. (Individual chapter pages, visualizations of RailsBridge's impact?)
 
-Repo: https://github.com/railsbridge/railsbridge_dot_org
-Feature Backlog: https://www.pivotaltracker.com/projects/710609
+* Repo: https://github.com/railsbridge/railsbridge_dot_org
+* Feature Backlog: https://www.pivotaltracker.com/projects/710609
 
 
 ## Communication Projects
