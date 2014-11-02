@@ -1,5 +1,3 @@
-SF meta-organizers are Lillie Chilen and Rachel Myers. This is how we roll.
-
 ## What's a meta-organizer?
 
 A meta-organizer finds workshop organizers and venues so that lots of workshops can happen in a given locale. Since we have 1-2 workshops a month in San Francisco, we spread out who's doing the heavy lifting of running each workshop.
