@@ -67,7 +67,7 @@ RailsBridge.org is a Rails app with static pages that hits a couple of API endpo
 
 # Roles
 
-There are a lot of projects up there! If you're interested in helping managing one or more, and want to help recruit other people to do projects, too, check out some of these roles that the RailsBridge board is currently looking to invent and fill. 
+There are a lot of projects up there! If you're interested in helping managing one or more, and want to help recruit other people to do projects, too, check out some of these roles that the RailsBridge board is currently looking to invent and fill. Since these roles are not chapter-specific, they can be filled by volunteers from anywhere!
 
 Email board@railsbridge.org if you're interested :boom:
 
@@ -78,6 +78,10 @@ Help teachers level up! Develop a way for teachers to get meaningful feedback, p
 #### Director of Communications
 
 Recruit and manage a team of people to spread the word about RailsBridge. This person could be the blog editor, tweet poster, and our PR lead, but we're hoping that they will instead work with other people to make sure those things are all happening. The board will definitely help with recruiting those people!
+
+#### Diversity & Inclusion Manager
+
+The majority of RailsBridge workshops have reached to women, but there are so many other groups that are much more underrepresented in tech, and we want to reach out to them! This person will build relationships with other organizations so we can reach out to other underrepresented populations in effective ways.
 
 #### Geographic Outreach Coordinator 
 
@@ -90,7 +94,3 @@ Sometimes organizations and companies want to give us stuff, or partner with us 
 #### Conference Outreach Coordinator 
 
 Many of our first workshops in a new location happen in conjunction with a conference. This person would proactively reach out to conferences to spread the good word about RailsBridge! They would work with the board to set a reasonable goal for number of new conference-adjacent workshops, and then go for it. (With the support and connections of the board, of course.)
-
-#### Diversity & Inclusion Manager
-
-The majority of RailsBridge workshops have reached to women, but there are so many other groups that are much more underrepresented in tech, and we want to reach out to them! This person will build relationships with other organizations so we can reach out to other underrepresented populations in effective ways.
