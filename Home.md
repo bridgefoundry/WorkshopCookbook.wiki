@@ -10,6 +10,4 @@
 
 ### [[Quotable Comments]]
 
-### [[People, Subcommittees, and GTD]]
-
 ### [[Repository of Blog Posts About RailsBridge]]
