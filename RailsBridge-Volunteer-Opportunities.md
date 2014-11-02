@@ -1,19 +1,3 @@
-## Coding Projects
-
-#### Bridge Troll
-Bridge Troll is our workshop and volunteer event registration system. It is well-tested Rails app developed mostly by [Travis Grathwell](https://github.com/railsbridge/bridge_troll/graphs/contributors). Travis is always happy to review pull requests!
-
-* Repo: https://github.com/railsbridge/bridge_troll
-* Feature backlog: https://www.pivotaltracker.com/n/projects/608983
-* Project mailing list: https://groups.google.com/forum/#!forum/bridge-troll
-
-#### RailsBridge.org
-RailsBridge.org is a Rails app with static pages that hits a couple of API endpoints in Bridge Troll to return workshop/event details. It's development has been mostly dormant since mid-2013, but there are some really fun projects waiting to happen there. (Individual chapter pages, visualizations of RailsBridge's impact?)
-
-* Repo: https://github.com/railsbridge/railsbridge_dot_org
-* Feature Backlog: https://www.pivotaltracker.com/projects/710609
-
-
 ## Communication Projects
 
 #### Improving Curriculum Feedback Loops
@@ -53,6 +37,21 @@ There are a lot of skills that it takes to become an effective developer. Do you
 * MobileBridge needs help improving their curriculum so less experienced teachers can use it. (It's currently experts-only, to some extent.) You can find them at https://github.com/mobilebridge/.
 * Some folks have discussed merging the Boston RailsBridge repo with the main RailsBridge repo. If you’d like to help with that, ping the Google group.
 * Add more exercises to the Ruby curriculum! [Inspiration here](Ruby Exercise Links)!
+
+## Coding Projects
+
+#### Bridge Troll
+Bridge Troll is our workshop and volunteer event registration system. It is well-tested Rails app developed mostly by [Travis Grathwell](https://github.com/railsbridge/bridge_troll/graphs/contributors). Travis is always happy to review pull requests!
+
+* Repo: https://github.com/railsbridge/bridge_troll
+* Feature backlog: https://www.pivotaltracker.com/n/projects/608983
+* Project mailing list: https://groups.google.com/forum/#!forum/bridge-troll
+
+#### RailsBridge.org
+RailsBridge.org is a Rails app with static pages that hits a couple of API endpoints in Bridge Troll to return workshop/event details. It's development has been mostly dormant since mid-2013, but there are some really fun projects waiting to happen there. (Individual chapter pages, visualizations of RailsBridge's impact?)
+
+* Repo: https://github.com/railsbridge/railsbridge_dot_org
+* Feature Backlog: https://www.pivotaltracker.com/projects/710609
 
 ## Other projects:
 
