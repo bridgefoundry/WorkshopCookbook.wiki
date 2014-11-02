@@ -2,7 +2,13 @@
 
 #### Improving Curriculum Feedback Loops
 
-There currently isn't a clear way for a student to give overall feedback about our curriculum. They can include it in the post-workshop survey, if they want, or create an issue on GitHub (which could be intimidating for some).
+There currently isn't a clear way for a student to give overall feedback about our curriculum. They can include it in the post-workshop survey, if they want, or create an issue on GitHub (which could be intimidating for some). How can we improve this?
+
+#### Curriculum Use Study & Presentation Update
+
+Some workshops are self-paced with TAs floating around to help people who are stuck; some workshops break into small groups and a teacher walks the students through the curriculum. We don't really know what percentage of workshops are each style. We need to make sure that we're clearly labeling our curricula for all the different ways that people run workshops.
+
+If you're interested in helping with this email board@railsbridge.org.
 
 #### The RailsBridge Blog
 
