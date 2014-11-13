@@ -8,10 +8,6 @@ The Finance Team is comprised of Rachel Myers, Melissa Xie, Austin Putman, Sarah
 
 The process and instructions for requesting grants and/or reimbursement for workshop expenses live at https://atrium.schoolfactory.org/bridgefoundry/node/108690
 
-***TO DO: Add process for payment via PEX card. this will not be a public link for now. ***
-
-***TO DO: Add process for working with approved vendors where applicable.***
-
 ## Tax-deductible Donations
 
 RailsBridge is a project of Bridge Foundry, which is part of School Factory, a 501c(3). This means we can accept tax-deductible donations! 
