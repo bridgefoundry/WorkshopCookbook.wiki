@@ -14,10 +14,9 @@ _This timeline was created with big workshops (50-100 students) in mind, so if y
 * [Check in with Isa to include your workshop in the RailsBridge Calendar](Workshop-Planning-Tasks/#wiki-calendarlisting)
 
 ### Somewhere around 3 weeks before
-* [Post the event on Meetup.com](Workshop-Planning-Tasks/#wiki-meetup)
+* [Post the event on Bridge Troll](Workshop-Planning-Tasks/#bridgetroll)
 
 ### Two Weeks Before
-* [Survey the students and volunteers](Workshop-Planning-Tasks/#wiki-survey)
 * [Arrange catering](Workshop-Planning-Tasks/#wiki-catering)
 * [Make after-party reservations](Workshop-Planning-Tasks/#wiki-afterparty)
 * [Train the teachers](Workshop-Planning-Tasks/#wiki-trainteachers)
