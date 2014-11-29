@@ -17,7 +17,8 @@ If this is your first time organizing, the meta-organizers will set you up with 
 
 ### <a name="bridgetroll"/>Post the event on Bridge Troll
 
-Bridge Troll is the RailsBridge-specific event management system we use to help Organizers have a better time. Visit [bridgetroll.herokuapp.com](http://bridgetroll.herokuapp.com), create an account, and make a new event by choosing "Organize an Event" in the bottom left.
+Bridge Troll is the RailsBridge-specific event management system we use to help Organizers have a better time. Visit [bridgetroll.org](https://www.bridgetroll.org/), create an account, and make a new event by choosing "Organize an Event" in the bottom left. If your workshop is at a new venue or a new chapter, you should create those things first (with the "Manage Locations" and "Manage Chapters" buttons).
+
 *ProTip: When adding organizers to the event, they can not be RSVP'd as an attendee. If you are having trouble upgrading a user to 'organizer', be sure that they are not yet currently associated with the event. 
 
 Copy an old workshop, update the details with your own, and have someone else read through it before posting. Because most people forget to update at least one piece of information, to various levels of tragedy.
@@ -28,7 +29,7 @@ Bridge Troll can be used to
  * Record check-ins of students and volunteers on Installfest and Workshop days
  * Arrange attending students and volunteers into small groups on the day of the event
 
-_In the week before the event, send pings to your students through Bridge Troll about Downloading & Installing Xcode so that everyone's ready for Installfest. Also remind them that they can return to Bridge Troll to modify their RSVP, class level preference, dietary and needs for any children they plan to bring._
+Bridge Troll automatically sends are reminder email three days before the event, but you can also send additional emails about downloading Xcode so that everyone's ready for Installfest if you're throwing a Rails workshop. Also remind them that they can return to Bridge Troll to modify their RSVP, class level preference, dietary and needs for any children they plan to bring.
 
 ### <a name="meetup"/>Publicize!
 
@@ -36,8 +37,11 @@ If your city has a Meetup related to the event your putting on (for example, a R
 
 ### <a name="catering"/>Arrange catering
 
-You can pick your own caterer, if you're in San Francisco, we have [[some suggestions|SF Catering and after party location suggestions]]! As you are getting quotes for the catering, check out the [[sample budget|sample budget]]. Totals will vary depending on the number of folks there and where you're getting the food, but you shouldn't spend more than $1,500 for the whole workshop.
+As you are getting quotes for the catering, check out the [[sample budget|sample budget]]. Totals will vary depending on the number of folks there and where you're getting the food, but you shouldn't spend more than $1,500 for the whole workshop.
 
+If you're in San Francisco, we have [[some suggestions|SF Catering and after party location suggestions]].
+
+(If you're not in SF, please feel free to add a page to this wiki with recommendations for your chapter!)
 
 ### Installfest
 Installfest food is pizza and hopefully salad. If the host has a beer fridge or kegerator to share, that's awesome, otherwise, get some beer, too. 
