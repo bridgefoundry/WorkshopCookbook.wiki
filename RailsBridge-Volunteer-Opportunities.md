@@ -75,9 +75,9 @@ Email board@railsbridge.org if you're interested :boom:
 
 Help teachers level up! Develop a way for teachers to get meaningful feedback, partner with other organizations to share best practices, improve the teacher training (or make a new one?), and more.
 
-#### Director of Communications
+#### Member of the Outreach and Communications Team
 
-Recruit and manage a team of people to spread the word about RailsBridge. This person could be the blog editor, tweet poster, and our PR lead, but we're hoping that they will instead work with other people to make sure those things are all happening. The board will definitely help with recruiting those people!
+We need blog writers, tweet posters, and our PR folks to join the team that is currently working on outreach and communications.
 
 #### Diversity & Inclusion Manager
 
