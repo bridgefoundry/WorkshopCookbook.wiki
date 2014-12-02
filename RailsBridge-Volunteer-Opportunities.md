@@ -21,7 +21,7 @@ Some post ideas:
 * Interview someone else about their experience (we can give you names!)
 * Share tips for leveling up as a student, teacher, or organizer
 
-We are currently looking for someone to be the RailsBridge Blog Editor. If you're interested in doing that, email board@railsbridge.org and we can chat about it!!!
+We are currently looking for people to be members of the RailsBridge communicatiosn team. If you're interested in doing that, email board@railsbridge.org and we can chat about it!!!
 
 #### A Road Map for RailsBridge
 
