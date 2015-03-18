@@ -6,7 +6,7 @@ The Finance Team is comprised of Rachel Myers, Melissa Xie, Austin Putman, Sarah
 
 ## Workshop Grants and Reimbursement
 
-The process and instructions for requesting grants and/or reimbursement for workshop expenses can be found  [here](https://atrium.schoolfactory.org/bridgefoundry/node/108690).
+Bridge Foundry is committed to providing support to chapters to hold a workshops and grow their local community. Fundraising is encouraged, but we do offer grants to help you get going if you do not have enough funds to cover workshop expenses. Whether you would like to apply for a grant, or you'd like to be reimbursed for workshop expenses from your earmarked funds you've raised, please see [the process and instructions for requesting grants and/or reimbursement for workshop expenses](https://atrium.schoolfactory.org/bridgefoundry/node/108690).
 
 ## Tax-deductible Donations
 
@@ -41,6 +41,3 @@ The main expense is catering, but you'll also need a few supplies (pens, nametag
 * Name tags and pens shouldn't cost you more than $30.
 * The Installfest instructions tell students to get a sticker from a volunteer when their install has been checked. You'll want to procure stickers from your sponsor if possible, otherwise star stickers work just fine.
 * It's helpful to find a space that has the necessary tables/chairs so that you don't have to worry about renting those.
-
-### Being Reimbursed
-* Check out the reimbursement process here: https://atrium.schoolfactory.org/bridgefoundry/node/108690 
