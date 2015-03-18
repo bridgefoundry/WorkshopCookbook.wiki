@@ -6,16 +6,16 @@ The Finance Team is comprised of Rachel Myers, Melissa Xie, Austin Putman, Sarah
 
 ## Workshop Grants and Reimbursement
 
-The process and instructions for requesting grants and/or reimbursement for workshop expenses can be found [https://atrium.schoolfactory.org/bridgefoundry/node/108690 here].
+The process and instructions for requesting grants and/or reimbursement for workshop expenses can be found [https://atrium.schoolfactory.org/bridgefoundry/node/108690] (here).
 
 ## Tax-deductible Donations
 
 RailsBridge is a project of Bridge Foundry, which is part of School Factory, a 501c(3). This means we can accept tax-deductible donations! 
 
-If you, as an organizer, would like to request a tax-deductible donation receipt for one of your donors, please check out [https://atrium.schoolfactory.org/bridgefoundry/node/108426 the process and instructions]. 
+If you, as an organizer, would like to request a tax-deductible donation receipt for one of your donors, please check out [https://atrium.schoolfactory.org/bridgefoundry/node/108426] (the process and instructions). 
 
 #### PayPal
-Any chapter that wishes to, may request a customized PayPal donation button that automatically earmarks donations made with that button to their chapter. You may request a customized button for your chapter's website by following [https://atrium.schoolfactory.org/bridgefoundry/node/110767 these instructions].
+Any chapter that wishes to, may request a customized PayPal donation button that automatically earmarks donations made with that button to their chapter. You may request a customized button for your chapter's website by following [https://atrium.schoolfactory.org/bridgefoundry/node/110767] (these instructions).
 
 #### Checks
 Checks can be sent to:
