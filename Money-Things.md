@@ -6,7 +6,7 @@ The Finance Team is comprised of Rachel Myers, Melissa Xie, Austin Putman, Sarah
 
 ## Workshop Grants and Reimbursement
 
-The process and instructions for requesting grants and/or reimbursement for workshop expenses can be found [https://atrium.schoolfactory.org/bridgefoundry/node/108690 "here"].
+The process and instructions for requesting grants and/or reimbursement for workshop expenses can be found  [here](https://atrium.schoolfactory.org/bridgefoundry/node/108690).
 
 ## Tax-deductible Donations
 
