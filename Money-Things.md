@@ -12,10 +12,10 @@ The process and instructions for requesting grants and/or reimbursement for work
 
 RailsBridge is a project of Bridge Foundry, which is part of School Factory, a 501c(3). This means we can accept tax-deductible donations! 
 
-If you, as an organizer, would like to request a tax-deductible donation receipt for one of your donors, please check out [https://atrium.schoolfactory.org/bridgefoundry/node/108426] (the process and instructions). 
+If you, as an organizer, would like to request a tax-deductible donation receipt for one of your donors, please check out [the process and instructions] (https://atrium.schoolfactory.org/bridgefoundry/node/108426). 
 
 #### PayPal
-Any chapter that wishes to, may request a customized PayPal donation button that automatically earmarks donations made with that button to their chapter. You may request a customized button for your chapter's website by following [https://atrium.schoolfactory.org/bridgefoundry/node/110767] (these instructions).
+Any chapter that wishes to, may request a customized PayPal donation button that automatically earmarks donations made with that button to their chapter. You may request a customized button for your chapter's website by following [these instructions] (https://atrium.schoolfactory.org/bridgefoundry/node/110767).
 
 #### Checks
 Checks can be sent to:
