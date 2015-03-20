@@ -20,11 +20,11 @@ Any chapter that wishes to, may request a customized PayPal donation button that
 #### Checks
 Checks can be sent to:
   
-Bridge Foundry c/o School Factory  
+School Factory  
 Shops of the Grand Ave  
 Plankinton Building  
 161 W Wisconsin Ave, #2  
-Milwaukee, WI 53204
+Milwaukee, WI 53203
 
 ## Sample Budget 
 
