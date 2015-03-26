@@ -2,7 +2,7 @@ Money! It's so fun! Or not, depending. Workshops can require dealing with some o
 
 ### Finance Team
 
-The Finance Team is comprised of Rachel Myers, Melissa Xie, Austin Putman, Sarah Allen, Mary Jenn and Sarah Mei. Finance things should be emailed to finance@schoolfactory.org.
+The Finance Team is comprised of Rachel Myers, Melissa Xie, Austin Putman, Sarah Allen, Mary Jenn and Sarah Mei. Finance things should be emailed to finance@bridgefoundry.org.
 
 ## Workshop Grants and Reimbursement
 
