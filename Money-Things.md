@@ -1,8 +1,13 @@
-Money! It's so fun! Or not, depending. Workshops can require dealing with some of it, so here's how we roll. (We try to avoid dealing with money by having sponsors order food directly, but that's not always possible. Such is life.)
+There are 2 ways to fund a workshop:
+
+* Donors can pay vendors directly; OR
+* Donors can pay RailsBridge, and organizers can use that money to pay vendors.
+
+Most of the information here is for the latter situation, but the Finance Team should be notified either way.
 
 ### Finance Team
 
-The Finance Team is comprised of Melissa Xie, Alyson La, and Rachel Myers. Finance things should be emailed to finance@railsbridge.org.
+The Finance Team is comprised of Melissa Xie, Alyson La, and Rachel Myers, and they can be reached at finance@railsbridge.org.
 
 ## Financing Workshops in New Cities
 
