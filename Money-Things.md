@@ -6,7 +6,14 @@ The Finance Team is comprised of Melissa Xie, Alyson La, and Rachel Myers. Finan
 
 ## Financing Workshops in New Cities
 
-If there's never been a workshop in your area, or if it's been a long time, it's important to email finance@railsbridge.org early in the workshop planning. Include in the email an estimate of the size of the workshop and what kind of fundraising you think you'll be able to do for the workshop. Also email us if you have concerns about being able to fund the workshop; sometimes we can help!
+If there's never been a workshop in your area, or if it's been a long time, email finance@railsbridge.org early in the workshop planning. The Finance Team can help you put your budget together and form a fundraising plan.
+
+When you write to us, include the following:
+
+* an estimate of the size of the workshop
+* potential resources for funding the workshop
+
+If you have concerns about being able to fund the workshop, reach out; sometimes we can help!
 
 ## Sample Workshop Budget 
 
@@ -27,15 +34,16 @@ Here are some figures from a previous workshop to give you an idea of how much t
 
 ## The Role of Bridge Foundry
 
-RailsBridge is a project of Bridge Foundry, which is part of School Factory, a 501(c)(3). This means we can accept tax-deductible donations!
+RailsBridge is a project of Bridge Foundry, which is part of School Factory, a 501(c)(3) organization. This means that we can accept tax-deductible donations.
 
-If you, as an organizer, would like to request a tax-deductible donation receipt for one of your donors, please check out [the process and instructions](https://atrium.schoolfactory.org/bridgefoundry/node/108426).
+If your donor would like to be invoiced for their tax-deductible donation, you can request it using [these instructions](https://atrium.schoolfactory.org/bridgefoundry/node/108426).
 
 ### Donations via Check
 
 If a donor wants to send a check, it can be sent to:
   
-School Factory  
+RailsBridge
+c/o School Factory  
 Shops of the Grand Ave  
 Plankinton Building  
 161 W Wisconsin Ave, #2  
