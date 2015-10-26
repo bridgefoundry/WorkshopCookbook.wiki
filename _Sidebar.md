@@ -6,5 +6,5 @@ This is the [Railsbridge](http://railsbridge.org) Github Wiki.
   * [[Workshop Planning Tasks]]
   * [[Installfest Tasks]]
   * [[Workshop Tasks]]
-  * [[Aftermath]]
+  * [[Post Workshop]]
 * [[Venue|Venue]]
