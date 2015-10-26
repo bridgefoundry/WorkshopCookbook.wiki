@@ -93,7 +93,6 @@ Information needed:
 Skills needed:
 
 * Ability to schedule drinks/coffee with all the organizers and hopefully the mentor
-* Excitement for RailsBridge and workshops
 * Ability to answer questions about organizing
 
 ### Making sure the workshop is actually being planned

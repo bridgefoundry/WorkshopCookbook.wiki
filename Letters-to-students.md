@@ -1,4 +1,6 @@
-# Lillie's letters to students
+# Sample letters to students
+
+**These are all RailsBridge-y, and may or may not be useful for you!**
 
 ### This is the first email that I sent via Meetup.com to those who had RSVP'd yes. It gave them about four days to take the survey.
 

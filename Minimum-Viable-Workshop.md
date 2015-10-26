@@ -1,4 +1,4 @@
-## What makes a workshop a Railsbridge Workshop?
+## What makes a workshop a *Bridge Workshop?
 * A commitment by the organizers, teachers, and students to increasing diversity in tech.
 * It's free!
 * An Installfest in which participants end up with a functional development environment on their machines.
@@ -41,8 +41,7 @@ If you're in one big space, or don't have enough volunteers to have a teacher pe
 
 Recommendations:
 * Divide students into approximate levels (maybe "Beginner" and "Advanced") and have them sit together.
-* Explain which curricula would be a good place to start, depending on their goals for the day.
- * The [Intro to Rails](http://docs.railsbridge.org/intro-to-rails/) curriculum starts with a few pages of Ruby before getting into Rails, so total beginners would be fine starting with that if they are excited about getting something online, or starting with our separate [Ruby curriculum](http://docs.railsbridge.org/ruby/).
+* If you have more than one curriculum option, explain which curricula would be a good place to start, depending on their goals for the day.
 * Again, remind volunteers to ask students how it's going, or what they're working on, since not all of them will raise their hands when they're stuck.
 
 #### Small Groups
@@ -55,7 +54,7 @@ Recommendations:
 
 ### Post-workshop
 
-* Give a short final presentation where you encourage people to keep learning and help out with RailsBridge if they want.
+* Give a short final presentation where you encourage people to keep learning and tell them how to help out with this *Bridge chapter.
 * Ending with a retro is a great way to find out what the students and volunteers found exciting and challenging about the day, and suggestions they have for making the next workshop better.
  * If you have the space, doing separate retros for students and volunteers can make it easier for each group to provide honest feedback about their experience, but together works, too.
 

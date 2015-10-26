@@ -36,8 +36,9 @@ If you have questions, email an organizer!
 
 ## Announcement for Volunteers
 
-### Ruby on Rails Outreach Workshop for (constituency). 
-(For example, "women" or "high school students")
+### \<Your Technology\> Workshop for \<Under-represented Population\>
+
+i.e. "JavaScript Workshop for Trans and Non-binary People" or "Go Workshop for Black and Latin@ People"
 
 ### When:
 * Installfest: (date/times)

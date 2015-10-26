@@ -1,17 +1,13 @@
-There's a Google Docs version of the feedback survey that you're welcome to use. Here's where the responses go and where you can edit the form: 
-https://docs.google.com/spreadsheet/ccc?key=0Al9a5yeo4q0AdDhDZC04Nmx6UnlGZmd5OUlGYmh0ZkE#gid=0
+**Bridge Troll has built-in survey functionality! Just go to the organizer console and click the "Send Survey" button.**
 
-You can send people to the survey here:
-https://docs.google.com/spreadsheet/viewform?formkey=dDhDZC04Nmx6UnlGZmd5OUlGYmh0ZkE6MQ#gid=2
+If you're not using Bridge Troll, you can create a Google Form asking for people's feedback. Here are the questions we usually ask: 
 
 If you want to make your own form, here's a text version of we have asked:
 
-### Railsbridge Feedback
-Thank you SO much for coming to this Railsbridge workshop! We'd love your candid feedback about the weekend. 
+### Workshop Feedback
+Thank you SO much for coming to this  workshop! We'd love your candid feedback about the weekend.
 
-Come back again soon, and if you want to get on the organizer's mailing list, join this Google group: http://groups.google.com/group/railsbridge-workshops?lnk=srg
-
-How likely are you to recommend a Railsbridge workshop to a friend or colleague?
+How likely are you to recommend a \<*Bridge\> workshop to a friend or colleague?
 
 1 2 3 4 5 6 7 8 9 10
 
@@ -19,11 +15,11 @@ Not at all likely --> Extremely likely
 
 **Stop**
 
-What should we stop doing to make Railsbridge better?
+What should we stop doing to make \<*Bridge\> better?
 
 **Start**
 
-What should we start doing to make Railsbridge better?
+What should we start doing to make \<*Bridge\> better?
 
 **Keep**
 
