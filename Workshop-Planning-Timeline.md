@@ -46,10 +46,10 @@ _This timeline was created with big workshops (50-100 students) in mind, so if y
 * [Retrospectives](Workshop-tasks#-retrospectives)
 * [Party party party!](Workshop-tasks#-party-party-party)
 
-### Aftermath
-* [Send follow-up encouragement to students, thank yous to teachers & host space](aftermath/#wiki-followup)
-* [Send a writeup and survey results to the organizer's email mailing list](aftermath/#wiki-writeup)
-* [Get reimbursed](aftermath/#wiki-reimburse)
+### After the workshop
+* [Send follow-up encouragement to students, thank yous to teachers & host space](post-workshop/#wiki-followup)
+* [Send a writeup and survey results to the organizer's email mailing list](post-workshop/#wiki-writeup)
+* [Get reimbursed](post-workshop/#wiki-reimburse)
 * [Update this wiki with your brilliant discoveries](aftermath/#wiki-updatewiki)
 
 ### [[Back to Cookbook Home|Cookbook]]
