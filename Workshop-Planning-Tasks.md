@@ -11,7 +11,7 @@ If this is your first time organizing, the meta-organizers will set you up with 
 
 ### <a name="bridgetroll"/>Post the event on Bridge Troll
 
-Bridge Troll is the *Bridge-specific event management system we use to make life easier for organizers. Visit [bridgetroll.org](https://www.bridgetroll.org/), create an account, and make a new event by choosing "Organize an Event" in the bottom left. If your workshop is at a new venue or a new chapter, you should create those things first (with the "Manage Locations" and "Manage Chapters" buttons).
+Bridge Troll is the *Bridge-specific event management system we use to make life easier for organizers. Visit [bridgetroll.org](https://www.bridgetroll.org/), create an account, and make a new event by clicking the "Organize an Event" button. If your workshop is at a new venue or a new chapter, you should create those things first (with the "Manage Locations" and "Manage Chapters" buttons).
 
 *ProTip: When adding organizers to the event, they can not be RSVP'd as an attendee. If you are having trouble upgrading a user to 'organizer', be sure that they are not yet currently associated with the event. 
 
