@@ -11,4 +11,3 @@ This is the [Railsbridge](http://railsbridge.org) Github Wiki.
 * [[The Three Main Roles|Three Main Roles]]
 * [[Venue|Venue]]
 * [[Templates and Materials|Templates and Materials]]
-* [[Class Level Grouping Guide|Class-level-grouping-guide]]
