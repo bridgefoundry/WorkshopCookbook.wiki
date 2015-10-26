@@ -12,7 +12,7 @@ The [[Workshop Planning Timeline]] is a good place to start; it's divided into s
 
 #### Help us make this better! :dancers: 
 
-Long ago, this cookbook was written for people organizing RailsBridge workshops in San Francisco. We have since removed what little Rails- and SF-specific content we could find, but there are probably things you've learned from organizing a *Bridge workshop that could benefit other people! Please help us by improving this wiki.
+Long ago, this cookbook was written for people organizing RailsBridge workshops in San Francisco. We have since removed the Rails- and SF-specific content we could find, but there are probably things you've learned from organizing a *Bridge workshop that could benefit other people! Please help us by improving this wiki.
 
 ![Poster with text "Always leave a place better than you found it"](http://www.octanecreative.com/gallery42/licensing/airstream_quote.jpg)
 
