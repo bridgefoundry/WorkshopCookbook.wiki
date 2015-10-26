@@ -29,7 +29,6 @@ _This timeline was created with big workshops (50-100 students) in mind, so if y
 ### At the Installfest
 * [Set up a good Installfest space](Installfest-Tasks#setting-up-a-good-installfest-space)
 * [Set up a welcome desk with class level confirmation](Installfest-Tasks#-welcome-desk-with-class-level-confirmation)
-* [Identify a Github point person for real-time updates](Installfest-Tasks#-identify-github-point-person-for-real-time-updates)
 * [Deal with inevitable issues](Installfest-Tasks#-dealing-with-inevitable-issues)
 
 ### At the Workshop
