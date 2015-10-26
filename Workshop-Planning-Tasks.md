@@ -85,8 +85,5 @@ A few of the things you'll do:
 ### <a name="objects"/>Obtain necessary objects: power cords, flash drives, name tags, pens, etc.
 > To do: develop physical items plans (#1 plan: don't lose the stuff)
 
-### <a name="slides"/>Update the pre- and post-workshop presentation slides
-* Templates and instructions live in [[Templates and Materials|Templates and Materials]]
-
 ### <a name="levels"/>Figure out student class levels
 * Use the Arrange Sections button on the Bridge Troll Organizer Console to have the COMPUTER set up a rough guesstimate of number of classes and sizes. It is very helpful to arrange the sections again the night before, after everyone has checked in at the installfest; that way you have a much better idea of what your actual workshop attendance will be. The computer's arrangement can be manually rearranged by drag-n-drop.   
