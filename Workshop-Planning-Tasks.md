@@ -82,6 +82,9 @@ A few of the things you'll do:
 * It's worth checking with the people who said they needed to bring children to make sure they still really do. Many do not realize that you will be providing it specifically for them, and will try and make other arrangements after requesting it. Check in with them as soon as you can after the initial request to confirm. 
 * We usually use a simple [parent waiver](https://www.dropbox.com/s/5nr2ctdpqk0cmiq/RailsBridge%20parent%20waiver.docx).  If requested by a venue, we can add more legal caveats.  We can share a sample of that (ask on the list).
 
+### <a name="slides"/>Update or create pre- and post-workshop presentation slides		
+* RailsBridge has slides that you are welcome to copy and edit: http://docs.railsbridge.org/workshop (under Materials for Organizers)
+
 ### <a name="objects"/>Obtain necessary objects: power cords, flash drives, name tags, pens, etc.
 > To do: develop physical items plans (#1 plan: don't lose the stuff)
 
