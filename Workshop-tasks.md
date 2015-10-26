@@ -5,7 +5,8 @@ _These bulletpoints make great checklists.  If you need to refer to them day-of,
 * Make sure you know how to turn on the projector for the opening presentation
 * Use the Bridge Troll class arrangements to figure out how many class spaces you need and double check that the classrooms/conference rooms have the necessary projectors or monitors & corresponding cords
 * Helpful signs
-  * Wifi Code & Social Hashtag - #RailsBridge
+  * Wifi details
+  * The workshop's hashtag
   * Directions to the bathrooms
   * Classrooms marked by class level
   * Giant "check in here" sign for welcome desk
@@ -40,7 +41,7 @@ _These bulletpoints make great checklists.  If you need to refer to them day-of,
 * Get your yeller to send 'em back to class.
 
 ### <a name="postsurvey"/> Email post-workshop survey link
-* Sometime after the last break, email the attendees a link to the post-workshop feedback survey. This currently is handled with a google docs form, but soon will be a Bridge Troll tool.
+* Sometime after the last break, email the attendees a link to the post-workshop feedback survey. If you are using Bridge Troll, there's a link to send out a survey to all the participants on the organizer console.
 
 ### <a name="closing"/> Closing presentation
 * Ask people for some things they learned, and get them excited about what they’ve learned and who they’ve gotten to know as a network of support to keep them involved. Encourage them to come back again, either as an attendee or volunteer. Let them know that it is perfectly okay to alternate between student and volunteer from event to event. 

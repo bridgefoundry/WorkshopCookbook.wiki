@@ -11,7 +11,7 @@ If this is your first time organizing, the meta-organizers will set you up with 
 
 ### <a name="bridgetroll"/>Post the event on Bridge Troll
 
-Bridge Troll is the RailsBridge-specific event management system we use to help Organizers have a better time. Visit [bridgetroll.org](https://www.bridgetroll.org/), create an account, and make a new event by choosing "Organize an Event" in the bottom left. If your workshop is at a new venue or a new chapter, you should create those things first (with the "Manage Locations" and "Manage Chapters" buttons).
+Bridge Troll is the *Bridge-specific event management system we use to help Organizers have a better time. Visit [bridgetroll.org](https://www.bridgetroll.org/), create an account, and make a new event by choosing "Organize an Event" in the bottom left. If your workshop is at a new venue or a new chapter, you should create those things first (with the "Manage Locations" and "Manage Chapters" buttons).
 
 *ProTip: When adding organizers to the event, they can not be RSVP'd as an attendee. If you are having trouble upgrading a user to 'organizer', be sure that they are not yet currently associated with the event. 
 
@@ -23,7 +23,7 @@ Bridge Troll can be used to
  * Record check-ins of students and volunteers on Installfest and Workshop days
  * Arrange attending students and volunteers into small groups on the day of the event
 
-Bridge Troll automatically sends are reminder email three days before the event, but you can also send additional emails about downloading Xcode so that everyone's ready for Installfest if you're throwing a Rails workshop. Also remind them that they can return to Bridge Troll to modify their RSVP, class level preference, dietary and needs for any children they plan to bring.
+Bridge Troll automatically sends are reminder email three days before the event, but you can also send additional emails as needed. Also remind them that they can return to Bridge Troll to modify their RSVP, class level preference, dietary and needs for any children they plan to bring.
 
 ### <a name="meetup"/>Publicize!
 
@@ -54,7 +54,7 @@ If the host company is not paying for it, ask for a quote to submit to Austin fo
 If lunch will be delivered, please make sure they come at least 30 minutes beforehand so you & your team have time to set up.  When setting up, try to make sure the food is accessible by many at the same time (perhaps various stations?) as lunch time goes by so fast.
 
 ### <a name="afterparty"/>Make after-party reservations
-It’s always great to thank volunteers for their time and help with a free drink after the event. This also gives the workshop goers a chance to socialize more and really build some networking connections that will help support them if they decide they now have the bug and want to actually delve into this awesome world of Ruby programming!
+It’s always great to thank volunteers for their time and help with a free drink after the event. This also gives the workshop goers a chance to socialize more and really build some networking connections that will help support them if they decide they now have the bug and want to actually delve into this awesome world of programming!
 
 Find someplace close. The closer the after-party is to the workshop site, the more likely it is that people won’t get lost or distracted between workshop and party. A deserted bar is ideal, a casual restaurant is also good. Most workshops end at 4:30 or so on Saturdays, which tends to be a slow time for bars and restaurants, but it pays to check.
 
