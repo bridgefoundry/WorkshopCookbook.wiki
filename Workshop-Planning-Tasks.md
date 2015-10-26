@@ -1,16 +1,10 @@
 ## When You Sign Up
 
-### <a name="joinlistserve"/>Join the organizers email mailing list
-If you haven't already, join: https://groups.google.com/forum/#!forum/railsbridge-workshops. You can email the list with questions, requests, panic, or jokes. We're all here to help. 
-
 ### <a name="createissue"/>Create an issue on the Organizers Github Repository
-As described in the [organizers repo](https://github.com/railsbridge/organizing#kick-off-a-workshop), we use Github Issues to help coordinate event planning. 
+As described in the [organizers repo](https://github.com/bridgefoundry/organizing), we use Github Issues to help coordinate event planning. 
 
 ### <a name="confirmvenue"/>Confirm dates & details with the hosting venue
-The Railsbridge meta-organizers have introduced you via email to the contact person at the venue. You'll want to confirm that the dates still work for them, how much room they have (which you will use to guide the RSVP cap on Bridge Troll), and lots of other details. So many, in fact, that we have a whole separate page: [[hosting venue questions|hosting venue questions]].
-
-### <a name="calendarlisting'/>Add your workshop to the RailsBridge website calendar
-You can announce your workshop on the listserve or contact Isa at miss.herico at gmail dot com.
+You should confirm with your contact at the venue that the dates still work for them, how much room they have (which you will use to guide the RSVP cap on Bridge Troll), and lots of other details. So many, in fact, that we have a whole separate page: [[hosting venue questions|hosting venue questions]].
 
 ### <a name="meetmentor"/>Meet your mentor
 If this is your first time organizing, the meta-organizers will set you up with a mentor to answer questions as they arise. Say hello now, in person or in the ether!
@@ -38,10 +32,6 @@ If your city has a Meetup related to the event your putting on (for example, a R
 ### <a name="catering"/>Arrange catering
 
 As you are getting quotes for the catering, check out the [[sample budget|sample budget]]. Totals will vary depending on the number of folks there and where you're getting the food, but you shouldn't spend more than $1,500 for the whole workshop.
-
-If you're in San Francisco, we have [[some suggestions|SF Catering and after party location suggestions]].
-
-(If you're not in SF, please feel free to add a page to this wiki with recommendations for your chapter!)
 
 ### Installfest
 Installfest food is pizza and hopefully salad. If the host has a beer fridge or kegerator to share, that's awesome, otherwise, get some beer, too. 
@@ -77,26 +67,19 @@ If a potential host demands a minimum bar tab or rental fee, go elsewhere! Plent
 ###  <a name="trainteachers"/>Train the teachers
 Set up a teacher training. This often happens during the week of the workshop. If you can't get a separate evening, you can do it during the Installfest, but try to get extra volunteers if you do that. Don't want to leave the student high and dry while teachers discuss best practices. 
 
-Take a look at the teacher training slides, which live at [http://curriculum.railsbridge.org/workshop/teacher_training](http://curriculum.railsbridge.org/workshop/teacher_training). Edit them as appropriate here: [https://github.com/railsbridge/workshop/blob/master/teachers/teacher_training.md](https://github.com/railsbridge/workshop/blob/master/teachers/teacher_training.md). 
-
 ### <a name="communicate"/>Communicate with everyone
 A few of the things you'll do:
-* Post/announce the workshop to the RubySF Meetup mailing list
+* Post the workshop to whatever mailing lists make sense for your region & community
 * Send Installfest instructions to attendees 
-* Remind attendees that if they have a Mac, they will need XCode prior to arriving to the Installfest
+* Remind attendees of any tasks they need to do prior to the workshops (for example, installing XCode)
 * Send logistical info (detailed schedule, parking info, etc.) 
 * Ask people at every turn to update their RSVP on Bridge Troll if they can't come or if their info needs changing.
-
-When people join the SF Ruby meetup to attend a workshop, they don't always realize that by default they will be getting the Ruby-6 mailing list into their inbox. In one of your emails, it's helpful to address that and explain where the email setting are or encourage them to filter the messages (but still pay attention! for future learning!). 
-
-You can find templates for emails in the [[materials section|materials]] under "Communication".
 
 
 ### <a name="childcare"/>Arrangements for Children
 * What we offer is a supervised play area. Since parents are nearby and ultimately responsible for their kids, we do not provide full child care with all that implies.  We use experienced babysitters or trusted volunteers.  We have never had professional child care facility or staff.  
 * Anecdotally, few people will bring kids, but knowing it is available will often allow parents to immediately RSVP, even if later a partner can take the kids; people more frequently need nursing/pumping space
 * It's worth checking with the people who said they needed to bring children to make sure they still really do. Many do not realize that you will be providing it specifically for them, and will try and make other arrangements after requesting it. Check in with them as soon as you can after the initial request to confirm. 
-* We have a list of contact info for sitters; email the workshop mailing list (which you should already be subscribed to!) at https://groups.google.com/forum/?fromgroups#!forum/railsbridge-workshops for access.
 * We usually use a simple [parent waiver](https://www.dropbox.com/s/5nr2ctdpqk0cmiq/RailsBridge%20parent%20waiver.docx).  If requested by a venue, we can add more legal caveats.  We can share a sample of that (ask on the list).
 
 ### <a name="objects"/>Obtain necessary objects: power cords, flash drives, name tags, pens, etc.
