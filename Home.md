@@ -4,10 +4,4 @@
 
 ### [[Feature Requests versus Pull Requests: a brief manifesto|Feature Requests v. Pull Requests]]
 
-### [[Meta-Organizer Cookbook]]
-
-### [[Development Glossary]]
-
-### [[Quotable Comments]]
-
-### [[Repository of Blog Posts About RailsBridge]]
+### [[A way of running a *Bridge chapter|A-way-to-run-a-*Bridge-chapter]]
