@@ -8,7 +8,6 @@ _This timeline was created with big workshops (50-100 students) in mind, so if y
 * [Recruit participants](Finding-space,-sponsors,-volunteers,-and-students/#wiki-find_students)
 
 ### First steps once the major details are ironed out
-* [Join the organizer's email mailing list](Workshop-Planning-Tasks/#wiki-joinlistserve)
 * [Confirm dates & details with the hosting venue](Workshop-Planning-Tasks/#wiki-confirmvenue)
 * [Meet your workshop mentor, if first time organizing](Workshop-Planning-Tasks/#wiki-meetmentor)
 
