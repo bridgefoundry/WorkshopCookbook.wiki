@@ -23,7 +23,7 @@ _This timeline was created with big workshops (50-100 students) in mind, so if y
 
 ### One Week Before
 * [Obtain necessary objects (power cords, flash drives, name tags, etc.)](Workshop-Planning-Tasks/#wiki-objects)
-* [Update the pre- and post-workshop presentation slides](Workshop-Planning-Tasks/#wiki-slides)
+* [Update or create your pre- and post-workshop presentation slides](Workshop-Planning-Tasks/#wiki-slides)
 * [Figure out student class levels](Workshop-Planning-Tasks/#wiki-levels)
 
 ### At the Installfest
