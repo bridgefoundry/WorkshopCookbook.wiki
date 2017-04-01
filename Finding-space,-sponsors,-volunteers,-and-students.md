@@ -1,6 +1,7 @@
 _Note: if you're in San Francisco, all of this is taken care of by your lovely meta-organizers._
 
 <a name="find_community"/>
+
 ## Identify existing communities to collaborate with
 
 If you're not already involved with your technology's local scene, Google is your friend. First find your local user groups; in some cities Meetup.com is a hub for user groups.
@@ -8,6 +9,7 @@ If you're not already involved with your technology's local scene, Google is you
 In addition to your local tech communities, think about finding organizations that are working with whatever demographic you're focusing on, like professional organizations, chamber of commerce-type organizations, and non-profits. 
 
 <a name="find_space"/>
+
 ## Find a space
 
 Not much you can do without a space, and the space you find will determine how many students you can have at your workshop. Here are a couple ideas for where to find spaces:
@@ -24,6 +26,7 @@ Consider that participants and volunteers will arrive by a variety of transport 
 Ask the venue about barriers to wheelchair accessibility, such as staircases, high curbs and narrow doorways.  Potential attendees need to know of these before signing up so include notices of them in your communications also.
 
 <a name="find_sponsor"/>
+
 ## Find a sponsor
 
 This really ties in with finding a space, as your sponsor might be the one to provide with a space. What is a sponsor, you ask? Well, think about the things you need that cost money – the two most common being renting the space and providing your attendees with lunch. If you can get a sponsor to donate the space, then you’ve saved yourself what could be your biggest cost. Sometimes, though, someone will offer you a space but require you to pay for security and whatnot. If so, then you’ll need another sponsor to pay for that. And of course, get somebody to pick up the lunch tab if you can. Remember, sponsors get publicity for their businesses or organizations out of sponsorship – which can mean an awful lot to them! But if all else fails, if you’ve got a space but no lunch, ask your participants to brown bag it.
@@ -35,11 +38,13 @@ We do encourage organizers who are able to seek sponsorship from companies and o
 To figure out how much you'll need to fundraise, check out the [[sample budget|Sample Budget]].
 
 <a name="set_date"/>
+
 ## Set a date and time 
 
 Plan the Installfest for a Friday evening and the workshop the following Saturday. Trust us, you need that extra day for the Installfest – students can’t do the workshop without it, it’s messy and takes everybody vastly different amounts of time.
 
 <a name="find_volunteers"/>
+
 ## Recruit volunteers to teach, TA, and help you organize
 
 Hopefully you have a friend or two helping you out. And maybe a few coworkers? Here are some of the positions you will need to fill:
@@ -55,6 +60,7 @@ For your first workshop, you’ll probably want to keep it simple and just have 
 If you don’t already have someone who’s handling logistics (signup forms, coordinating with the event host, figuring out lunch, etc.), convince one of the people you find early on to take that role. Don’t be afraid to delegate to point people! Being the point person on something is not more work, just a different set of responsibilities. No one wants to die the painful, stressful death caused by trying to do everything.
 
 <a name="find_students"/>
+
 ## Recruit participants 
 
 A workshop’s no fun if nobody comes. Find out the capacity of the space you’ll be in so that you don’t sign up more people than you have capacity for. But remember, a lot of the people who sign up won’t show – could be as many as half. Plan accordingly.
