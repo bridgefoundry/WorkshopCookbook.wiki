@@ -1,4 +1,9 @@
-## Installfest Tasks
+Technologies that require more than a web browser and terminal/command line typically have an "installfest" the evening or day before the workshop for attendees to have hands-on help with setting up their dev environment. 
+
+## Why an installfest?
+This is an important equalizer so that people come to the workshop ready to learn and make.  So that teachers and TAs can focus on teaching the core curriculum, we have a policy of telling students that this is required and if anyone skips it, then we tell them they are welcome to listen in and observe or come to a future workshop.  (Of course, you can choose to make an exception if you have lots of extra volunteers, but be careful of the impact on the rest of the students and volunteers.)
+
+## Installfest tasks
 _Remember that you have tons of volunteers eager to help, allow them to help by delegating!_
 ### <a name="installspace"/>Setting up a good Installfest space
 * Post the wireless SSID & password often and visibly. 
